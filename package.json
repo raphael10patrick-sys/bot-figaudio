@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "whatsapp-web.js": "^1.26.0",
-    "qrcode-terminal": "^8.0.2",
+    "qrcode-terminal": "^0.12.0",
     "fluent-ffmpeg": "^2.1.2",
     "ffmpeg-static": "^5.2.0"
   }
