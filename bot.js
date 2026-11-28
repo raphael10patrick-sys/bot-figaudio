@@ -64,7 +64,7 @@ client.on('message_create', async msg => {
 
 client.initialize();setTimeout(async () => {
   try {
-    const codigo = await client.requestPairingCode('5527999999999');
+    const codigo = await client.requestPairingCode('5527992022802');
     console.log('SEU CODIGO É: ' + codigo);
   } catch(e) {
     console.log('Erro codigo: ' + e.message);
