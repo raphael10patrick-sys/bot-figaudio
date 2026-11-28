@@ -10,7 +10,7 @@ const client = new Client({
     puppeteer: { headless: true, args: ['--no-sandbox'] }
 });
 
-client.on('qr', qr => qrcode.generate(qr, {small: true}));
+//client.on('qr', qr => qrcode.generate(qr, {small: true}));
 client.on('ready', () => console.log('BOT PRONTO!'));
 
 client.on('message_create', async msg => {
@@ -62,4 +62,11 @@ client.on('message_create', async msg => {
     }
 });
 
-client.initialize();
+client.initialize();setTimeout(async () => {
+  try {
+    const codigo = await client.requestPairingCode('5527999999999');
+    console.log('SEU CODIGO É: ' + codigo);
+  } catch(e) {
+    console.log('Erro codigo: ' + e.message);
+  }
+}, 8000);
